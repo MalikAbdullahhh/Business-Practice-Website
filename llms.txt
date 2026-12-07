@@ -1,0 +1,20 @@
+# Sundown Studio Website Clone (HTML, CSS, JavaScript)
+
+> Front-end practice clone of the Sundown Studio agency website in plain HTML, CSS and JavaScript, built by Abdullah Malik (Fluxwright) following Sheryians Coding School's tutorial by Sarthak Sharma.
+
+Learning project, not affiliated with Sundown Studio. Features: autoplaying video hero, infinite moving-text marquee, featured-projects list with floating hover image, clickable Design / Project / Execution section that swaps text and image, Swiper 11 client slider, reveal footer, three responsive breakpoints. Stack: HTML5, CSS3, vanilla JS, Swiper, Remix Icon (Locomotive Scroll included but disabled). Hosted on Cloudflare Workers.
+
+## Pages
+
+- [Sundown Studio website clone – live demo + FAQ](https://business-practice.fluxwright.co/): the full one-page clone with About and FAQ section
+
+## Source
+
+- [Source code on GitHub](https://github.com/MalikAbdullahhh/Business-Practice-Website)
+
+## About
+
+- Built by [Abdullah Malik](https://abdullahmalik.work), full-stack + AI developer and product designer ([GitHub](https://github.com/MalikAbdullahhh), [LinkedIn](https://www.linkedin.com/in/abdullahmalik7/))
+- Published by [Fluxwright](https://www.fluxwright.co), a digital studio for AI agents, automation, websites, web apps and mobile apps
+- Tutorial: Sheryians Coding School (Sarthak Sharma), https://www.youtube.com/@sheryians
+- Original design and brand: Sundown Studio

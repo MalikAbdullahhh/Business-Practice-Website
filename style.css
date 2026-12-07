@@ -21,6 +21,74 @@ body::-webkit-scrollbar {
   z-index: 10;
 }
 
+/* Former h1 headings are h2 now; keep the browser's h1 size for them */
+h2 {
+  font-size: 2em;
+}
+
+/* About + FAQ (SEO) */
+#aboutProject {
+  background-color: #efeae3;
+  padding: 8vw 6vw;
+  color: #000;
+}
+#aboutProject .aboutLabel {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 2rem;
+}
+#aboutProject .aboutLabel div {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #fe3116;
+}
+#aboutProject .aboutLabel p {
+  font-size: 16px;
+  font-weight: 500;
+}
+#aboutProject h1 {
+  font-size: clamp(2rem, 4.5vw, 4.5rem);
+  font-weight: 500;
+  line-height: 1.05;
+  margin-bottom: 2rem;
+  max-width: 70rem;
+}
+#aboutProject .aboutLead {
+  font-size: clamp(1.05rem, 1.5vw, 1.45rem);
+  line-height: 1.5;
+  max-width: 62rem;
+}
+#aboutProject h2 {
+  font-size: clamp(1.4rem, 2.4vw, 2.4rem);
+  font-weight: 500;
+  margin: 4rem 0 1.5rem;
+}
+#aboutProject .faqItem {
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  padding: 1.5rem 0;
+  max-width: 70rem;
+}
+#aboutProject .faqItem h3 {
+  font-size: clamp(1.1rem, 1.6vw, 1.5rem);
+  font-weight: 500;
+  margin-bottom: 0.6rem;
+}
+#aboutProject .faqItem p {
+  color: #504a45;
+  line-height: 1.6;
+}
+#aboutProject .aboutNote {
+  margin-top: 3rem;
+  font-size: 14px;
+  color: #504a45;
+}
+#aboutProject a,
+#socials a {
+  color: #fe3116;
+}
+
 @media (max-width: 480px) {
   #pageOne {
     width: 100%;
@@ -186,7 +254,7 @@ body::-webkit-scrollbar {
     display: none;
   }
 
-  .con h1 {
+  .con h2 {
     display: inline-block;
     font-size: 9vw;
   }
@@ -239,7 +307,7 @@ body::-webkit-scrollbar {
     font-size: 2.3vw;
   }
 
-  #sectionThree #TP1 h1 {
+  #sectionThree #TP1 h2 {
     padding: 0px 8vw;
   }
 
@@ -360,7 +428,7 @@ body::-webkit-scrollbar {
     overflow: hidden;
   }
 
-  .projects h1 {
+  .projects h2 {
     font-size: 9vw;
     padding-top: 10px;
     position: relative;
@@ -425,7 +493,7 @@ body::-webkit-scrollbar {
     cursor: pointer;
   }
 
-  #sideHeadings h1 {
+  #sideHeadings h2 {
     padding: 0.5vh 3vw;
     font-size: 8vw;
     line-height: 35px;
@@ -505,7 +573,7 @@ body::-webkit-scrollbar {
   #footerMainHeading {
     padding-top: 30vw;
   }
-  #footerMainHeading h1 {
+  #footerMainHeading h2 {
     color: white;
     line-height: 90%;
     font-size: 22vw;
@@ -810,7 +878,7 @@ body::-webkit-scrollbar {
     display: none;
   }
 
-  .con h1 {
+  .con h2 {
     display: inline-block;
     font-size: 9vw;
   }
@@ -982,7 +1050,7 @@ body::-webkit-scrollbar {
     overflow: hidden;
   }
 
-  .projects h1 {
+  .projects h2 {
     position: relative;
     z-index: 9;
   }
@@ -1064,7 +1132,7 @@ body::-webkit-scrollbar {
     cursor: pointer;
   }
 
-  #sideHeadings h1 {
+  #sideHeadings h2 {
     padding: 0.5vh 3vw;
     font-size: 5.5vw;
     line-height: 35px;
@@ -1144,7 +1212,7 @@ body::-webkit-scrollbar {
   #footerMainHeading {
     padding-top: 11vw;
   }
-  #footerMainHeading h1 {
+  #footerMainHeading h2 {
     color: white;
     line-height: 140%;
     font-size: 22vw;
@@ -1274,7 +1342,7 @@ body::-webkit-scrollbar {
 } */
 }
 
-@media (min-width: 769px) and (max-width: 1280px) {
+@media (min-width: 769px) {
   #pageOne {
     width: 100%;
     min-height: 100vh;
@@ -1448,7 +1516,7 @@ body::-webkit-scrollbar {
     display: none;
   }
 
-  .con h1 {
+  .con h2 {
     display: inline-block;
     font-size: 9vw;
   }
@@ -1500,7 +1568,7 @@ body::-webkit-scrollbar {
     font-size: 2vw;
   }
 
-  #sectionThree #TP1 h1 {
+  #sectionThree #TP1 h2 {
     padding-left: 30px;
   }
 
@@ -1610,7 +1678,7 @@ body::-webkit-scrollbar {
     overflow: hidden;
   }
 
-  .projects h1 {
+  .projects h2 {
     position: relative;
     z-index: 9;
   }
@@ -1731,7 +1799,7 @@ body::-webkit-scrollbar {
     cursor: pointer;
   }
 
-  #sideHeadings h1 {
+  #sideHeadings h2 {
     padding: 0.5vh 3vw;
     font-size: 4.5vw;
     color: rgb(80, 74, 69);
@@ -1811,7 +1879,7 @@ body::-webkit-scrollbar {
   #footerMainHeading {
     padding-top: 11vw;
   }
-  #footerMainHeading h1 {
+  #footerMainHeading h2 {
     color: white;
     line-height: 78%;
     font-size: 22vw;
